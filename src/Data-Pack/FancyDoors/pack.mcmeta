@@ -1,11 +1,11 @@
 {
    "pack": {
-      "pack_format": 121,
+      "pack_format": 129,
       "min_format": 80,
-      "max_format": 121,
+      "max_format": 129,
       "supported_formats": {
          "min_inclusive": 80,
-         "max_inclusive": 121
+         "max_inclusive": 129
       },
       "description": [{"text":"Redstone⁴'s","color":"red"},{"text":" 𝓯𝓪𝓷𝓬𝔂 𝓭𝓸𝓸𝓻𝓼","color":"green"}]
    },
@@ -72,9 +72,9 @@
             "directory": "old_unsupported_version"
          },
          {
-            "min_format": 122,
+            "min_format": 130,
             "max_format": 1024,
-            "formats": [122, 1024],
+            "formats": [130, 1024],
             "directory": "future_unsupported_version"
          }
       ]
